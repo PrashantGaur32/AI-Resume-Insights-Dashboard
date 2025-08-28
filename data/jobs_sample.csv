@@ -1,0 +1,11 @@
+id,title,company,location,posted,description
+1,Data Analyst,Acme Corp,"Bengaluru, IN",2025-07-10,"We need a Data Analyst skilled in SQL, Python, Excel, Power BI and storytelling. Experience with Pandas, NumPy, matplotlib, A/B testing and KPI tracking."
+2,Business Data Analyst,FinX,"Mumbai, IN",2025-06-28,"Strong SQL and Tableau or Power BI. Communication, stakeholder management, churn and retention analysis, segmentation. Knowledge of Git/GitHub a plus."
+3,Analytics Associate,RetailCo,"Delhi, IN",2025-05-15,"Python, Pandas, scikit-learn, time series forecasting, KPI dashboards in Power BI, SQL on PostgreSQL. Experience with A/B testing and ROI analysis."
+4,Junior Data Scientist,HealthAI,"Hyderabad, IN",2025-05-22,"Experience with NLP and basic TensorFlow or PyTorch. SQL, Python, Docker, APIs, and Streamlit for quick prototypes. Communication and presentation skills required."
+5,Reporting Analyst,LogiTrans,"Pune, IN",2025-04-30,"Excel (Power Query, Power Pivot), DAX, Power BI dashboards. ETL with Airflow is a plus. Forecasting, cohort analysis, stakeholder management."
+6,Data Analyst (Marketing),AdWave,Remote,2025-03-19,"SQL, Python, Tableau/Power BI, experimentation and A/B testing, segmentation, attribution, churn, retention. Git and GitHub for version control."
+7,Data Engineer (Entry),DataPipe,"Chennai, IN",2025-02-11,"Build ETL pipelines with Airflow, Docker, APIs. Work with Spark, AWS or GCP. Python and SQL required. Collaboration and documentation."
+8,Insights Analyst,ShopSmart,"Kolkata, IN",2025-01-05,"Strong Excel, SQL, Power BI, story-telling and presentation. Time series forecasting and ROI. Exposure to GitHub and basic Linux."
+9,Data Analyst Intern,StartUpX,"Noida, IN",2024-12-18,"Python, Pandas, SQL, Matplotlib/Seaborn, stakeholder management, communication. Build dashboards in Power BI. Knowledge of APIs helpful."
+10,Product Analyst,AppWorks,Remote,2024-11-27,"Experimentation, cohort analysis, retention, churn, KPI, attribution. Tools: SQL, Python, Tableau/Power BI. GitHub workflows experience preferred."
